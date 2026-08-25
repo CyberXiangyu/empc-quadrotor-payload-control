@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or framework, please cite it as below."
+authors:
+  - family-names: "Zhang"
+    given-names: "Xiangyu"
+  - family-names: "Wang"
+    given-names: "Yi"
+  - family-names: "Mu"
+    given-names: "Bingxian"
+  - family-names: "Yoon"
+    given-names: "Se Young"
+title: "EMPC-Based Flight Control and Collision-Free Path Planning for a Quadrotor With Unbalanced Payload"
+version: 1.0.0
+date-released: 2025-06-16
+url: "https://github.com/XiangyuZhang-cyber/empc-quadrotor-payload-control"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Zhang"
+      given-names: "Xiangyu"
+    - family-names: "Wang"
+      given-names: "Yi"
+    - family-names: "Mu"
+      given-names: "Bingxian"
+    - family-names: "Yoon"
+      given-names: "Se Young"
+  journal: "IEEE"
+  title: "EMPC-Based Flight Control and Collision-Free Path Planning for a Quadrotor With Unbalanced Payload"
+  year: 2025
